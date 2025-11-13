@@ -2,7 +2,7 @@
 
 A TypeScript library for generating Poisson disk sampled points with **variable radii**. Unlike traditional Poisson disk samplers that use a fixed minimum distance, this library allows each item to have its own radius, making it perfect for placing objects of different sizes (like images, sprites, or UI elements) without overlap.
 
-This was built for an interactive exhibition, where images needed to be 'scattered' across an infinite canvas with roughly equal distance but an organic feel. Poisson disk sampling is a good solution for this use case, but no libraries exist that allow for dynamic radii. Alternatively something like d3-force will work as a physics-based approach. But
+This was built for an interactive exhibition, where images needed to be 'scattered' across an infinite canvas with roughly equal distance but an organic feel. Poisson disk sampling is a good solution for this use case, but no libraries exist that allow for dynamic radii. Alternatively something like d3-force will work as a physics-based approach, this works better for static, deterministic layouts.
 
 ## Features
 
@@ -230,6 +230,9 @@ yarn build
 
 # Run tests
 yarn test
+
+# Run tests in watch mode (for development)
+yarn test:watch
 
 # Run tests with coverage
 yarn test:coverage
